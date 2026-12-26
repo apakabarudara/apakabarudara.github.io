@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:03:19.781Z",
+  "generated_at": "2026-12-26T21:45:03.048Z",
   "locations": [
     {
       "id": "pekanbaru",
@@ -12,58 +12,46 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 6.7,
+        "value": 7.1,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 0,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
-      "wind_dir": "Barat laut",
+      "wind_dir": "Utara",
       "outlook": [
         {
           "date": "2026-12-27",
           "pm25_mean": 5.4,
           "band": 1,
-          "rain_mm": 20.1
+          "rain_mm": 27.8
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 7.6,
           "band": 1,
-          "rain_mm": 8.1
+          "rain_mm": 7.7
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 8.6,
           "band": 1,
-          "rain_mm": 4.3
+          "rain_mm": 18.6
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 11.9,
           "band": 1,
-          "rain_mm": 16.1
+          "rain_mm": 9.5
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 9
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 6.3
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 4.8
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 3.9
@@ -147,6 +135,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 7.9
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 7
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 6.6
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 5.5
         }
       ]
     },
@@ -161,58 +161,46 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 3,
+        "value": 2.8,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 0,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
-      "wind_dir": "Barat",
+      "wind_dir": "Selatan",
       "outlook": [
         {
           "date": "2026-12-27",
           "pm25_mean": 2.7,
           "band": 1,
-          "rain_mm": 48.9
+          "rain_mm": 34.2
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 3.5,
           "band": 1,
-          "rain_mm": 17.9
+          "rain_mm": 12.5
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 5.9,
           "band": 1,
-          "rain_mm": 16.6
+          "rain_mm": 12.6
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 8.9,
           "band": 1,
-          "rain_mm": 6
+          "rain_mm": 9.6
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 1.4
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 1.1
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 1
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 1
@@ -296,6 +284,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 3.2
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 2.8
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 2.5
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 2.2
         }
       ]
     },
@@ -314,54 +314,42 @@
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 0,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
-      "wind_dir": "Barat",
+      "wind_dir": "Utara",
       "outlook": [
         {
           "date": "2026-12-27",
           "pm25_mean": 4.6,
           "band": 1,
-          "rain_mm": 14.4
+          "rain_mm": 24.3
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 5.8,
           "band": 1,
-          "rain_mm": 10.4
+          "rain_mm": 12.5
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 6.1,
           "band": 1,
-          "rain_mm": 1.6
+          "rain_mm": 3.5
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 7.6,
           "band": 1,
-          "rain_mm": 7.9
+          "rain_mm": 3.8
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 5.2
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 5.4
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 5.4
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 5.7
@@ -445,6 +433,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 5.6
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 5.7
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 5.7
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 4.8
         }
       ]
     },
@@ -459,17 +459,17 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 5,
+        "value": 5.3,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 0,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
       "wind_dir": "Barat laut",
       "outlook": [
@@ -477,40 +477,28 @@
           "date": "2026-12-27",
           "pm25_mean": 5.9,
           "band": 1,
-          "rain_mm": 5.6
+          "rain_mm": 20.1
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 5,
           "band": 1,
-          "rain_mm": 3.2
+          "rain_mm": 11.9
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 5.1,
           "band": 1,
-          "rain_mm": 4.1
+          "rain_mm": 2.6
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 8.1,
           "band": 1,
-          "rain_mm": 10.3
+          "rain_mm": 6.3
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 6.2
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 5.5
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 4.9
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 4.4
@@ -594,6 +582,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 7
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 6.2
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 5.3
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 4.4
         }
       ]
     },
@@ -608,58 +608,46 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 14.6,
+        "value": 12.9,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 0,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
-      "wind_dir": "Timur",
+      "wind_dir": "Barat",
       "outlook": [
         {
           "date": "2026-12-27",
           "pm25_mean": 9.5,
           "band": 1,
-          "rain_mm": 23.7
+          "rain_mm": 16.2
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 13.4,
           "band": 1,
-          "rain_mm": 10.5
+          "rain_mm": 17.2
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 11.9,
           "band": 1,
-          "rain_mm": 12.8
+          "rain_mm": 13.1
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 12.7,
           "band": 1,
-          "rain_mm": 20.6
+          "rain_mm": 14.1
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 10.5
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 11.2
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 11.5
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 9.8
@@ -743,6 +731,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 12.9
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 13.4
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 14.6
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 16.5
         }
       ]
     },
@@ -757,37 +757,37 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 2.9,
+        "value": 2.3,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 0,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
-      "wind_dir": "Timur laut",
+      "wind_dir": "Utara",
       "outlook": [
         {
           "date": "2026-12-27",
           "pm25_mean": 1.9,
           "band": 1,
-          "rain_mm": 14.8
+          "rain_mm": 8.5
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 2.7,
           "band": 1,
-          "rain_mm": 17
+          "rain_mm": 22
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 2.5,
           "band": 1,
-          "rain_mm": 10.2
+          "rain_mm": 15.7
         },
         {
           "date": "2026-12-30",
@@ -797,18 +797,6 @@
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 2.1
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 1.8
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 1.5
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 0.7
@@ -892,6 +880,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 3.2
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 2.7
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 2.5
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 2.5
         }
       ]
     },
@@ -906,17 +906,17 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 8.4,
+        "value": 8.1,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 0,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
       "wind_dir": "Utara",
       "outlook": [
@@ -924,40 +924,28 @@
           "date": "2026-12-27",
           "pm25_mean": 4.3,
           "band": 1,
-          "rain_mm": 15.4
+          "rain_mm": 20.8
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 4.1,
           "band": 1,
-          "rain_mm": 2.8
+          "rain_mm": 8
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 3.8,
           "band": 1,
-          "rain_mm": 7
+          "rain_mm": 19.9
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 3.3,
           "band": 1,
-          "rain_mm": 15.7
+          "rain_mm": 7.2
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 7.5
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 7.2
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 6.8
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 5.5
@@ -1041,6 +1029,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 6.1
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 6.9
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 7.3
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 7.3
         }
       ]
     },
@@ -1055,58 +1055,46 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 7.2,
+        "value": 6.8,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 0,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
-      "wind_dir": "Barat",
+      "wind_dir": "Utara",
       "outlook": [
         {
           "date": "2026-12-27",
           "pm25_mean": 3.3,
           "band": 1,
-          "rain_mm": 13.1
+          "rain_mm": 13.3
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 3.9,
           "band": 1,
-          "rain_mm": 2.9
+          "rain_mm": 4.7
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 3.7,
           "band": 1,
-          "rain_mm": 17.1
+          "rain_mm": 18.1
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 2.4,
           "band": 1,
-          "rain_mm": 5.7
+          "rain_mm": 12.3
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 4.4
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 4.3
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 4.2
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 4.1
@@ -1190,6 +1178,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 5.5
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 5.4
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 5.8
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 6.2
         }
       ]
     },
@@ -1204,58 +1204,46 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 12.2,
+        "value": 10.9,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
-        "count": 0,
+        "count": 3,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
-      "wind_dir": "Barat laut",
+      "wind_dir": "Utara",
       "outlook": [
         {
           "date": "2026-12-27",
           "pm25_mean": 7.8,
           "band": 1,
-          "rain_mm": 22.2
+          "rain_mm": 15.7
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 13.1,
           "band": 1,
-          "rain_mm": 5.4
+          "rain_mm": 13.5
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 14.8,
           "band": 1,
-          "rain_mm": 6.6
+          "rain_mm": 20.9
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 6.9,
           "band": 1,
-          "rain_mm": 5.5
+          "rain_mm": 12.2
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 5.7
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 3.8
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 4.6
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 5.6
@@ -1339,6 +1327,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 25.8
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 25.4
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 22.9
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 21.5
         }
       ]
     },
@@ -1353,58 +1353,46 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 12.6,
+        "value": 12,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
-        "count": 0,
+        "count": 3,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
-      "wind_dir": "Utara",
+      "wind_dir": "Timur laut",
       "outlook": [
         {
           "date": "2026-12-27",
           "pm25_mean": 8.8,
           "band": 1,
-          "rain_mm": 24.6
+          "rain_mm": 17.7
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 15.6,
           "band": 2,
-          "rain_mm": 12.6
+          "rain_mm": 16.1
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 19.9,
           "band": 2,
-          "rain_mm": 9.2
+          "rain_mm": 24.4
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 9.5,
           "band": 1,
-          "rain_mm": 11.6
+          "rain_mm": 12.7
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 9.4
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 7.7
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 7.5
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 7.9
@@ -1488,6 +1476,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 26.2
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 25.4
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 23.2
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 19.6
         }
       ]
     },
@@ -1502,17 +1502,17 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 7.8,
+        "value": 7.5,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
-        "count": 12,
+        "count": 30,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
       "wind_dir": "Barat",
       "outlook": [
@@ -1520,40 +1520,28 @@
           "date": "2026-12-27",
           "pm25_mean": 7.6,
           "band": 1,
-          "rain_mm": 1.1
+          "rain_mm": 5.1
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 8.7,
           "band": 1,
-          "rain_mm": 9.5
+          "rain_mm": 5.3
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 6.5,
           "band": 1,
-          "rain_mm": 18.8
+          "rain_mm": 13.9
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 8.2,
           "band": 1,
-          "rain_mm": 2.3
+          "rain_mm": 3.3
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 8.4
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 7.5
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 7.3
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 7.6
@@ -1637,6 +1625,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 15.5
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 15.5
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 14.3
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 12.1
         }
       ]
     },
@@ -1651,17 +1651,17 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 7.4,
+        "value": 6.1,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
-        "count": 3,
+        "count": 6,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
       "wind_dir": "Barat",
       "outlook": [
@@ -1669,40 +1669,28 @@
           "date": "2026-12-27",
           "pm25_mean": 6.2,
           "band": 1,
-          "rain_mm": 0.8
+          "rain_mm": 8.4
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 6.2,
           "band": 1,
-          "rain_mm": 16.2
+          "rain_mm": 16.5
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 4.9,
           "band": 1,
-          "rain_mm": 14.2
+          "rain_mm": 13.6
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 7.3,
           "band": 1,
-          "rain_mm": 7.2
+          "rain_mm": 4
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 3.1
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 2.7
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 2.9
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 3.2
@@ -1786,6 +1774,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 6.1
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 6.1
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 4.3
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 3.4
         }
       ]
     },
@@ -1800,17 +1800,17 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 6.6,
+        "value": 5.8,
         "unit": "ug/m3",
         "band": 1,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 2,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
       "wind_dir": "Utara",
       "outlook": [
@@ -1818,40 +1818,28 @@
           "date": "2026-12-27",
           "pm25_mean": 3.9,
           "band": 1,
-          "rain_mm": 0.4
+          "rain_mm": 0.9
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 3.7,
           "band": 1,
-          "rain_mm": 3
+          "rain_mm": 4.6
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 1.6,
           "band": 1,
-          "rain_mm": 8.7
+          "rain_mm": 14.3
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 1.9,
           "band": 1,
-          "rain_mm": 3.8
+          "rain_mm": 3.4
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 3.9
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 3.6
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 3.4
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 3.4
@@ -1935,6 +1923,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 5.5
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 5.4
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 5.1
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 3.4
         }
       ]
     },
@@ -1949,58 +1949,46 @@
         "source_url": "https://ispu.kemenlh.go.id/app/#/"
       },
       "pm25_model": {
-        "value": 25.9,
+        "value": 26.4,
         "unit": "ug/m3",
         "band": 2,
         "source": "CAMS global via Open-Meteo",
-        "updated_at": "2026-12-26T18:00:00.000Z"
+        "updated_at": "2026-12-26T21:00:00.000Z"
       },
       "hotspots_24h": {
         "count": 0,
         "radius_km": 100,
         "source": "NASA FIRMS VIIRS NOAA-20 NRT",
-        "updated_at": "2026-12-26T18:03:19.781Z"
+        "updated_at": "2026-12-26T21:45:03.048Z"
       },
-      "wind_dir": "Timur laut",
+      "wind_dir": "Tenggara",
       "outlook": [
         {
           "date": "2026-12-27",
           "pm25_mean": 24.9,
           "band": 2,
-          "rain_mm": 15.3
+          "rain_mm": 33.4
         },
         {
           "date": "2026-12-28",
           "pm25_mean": 25.9,
           "band": 2,
-          "rain_mm": 4.8
+          "rain_mm": 9
         },
         {
           "date": "2026-12-29",
           "pm25_mean": 34.7,
           "band": 2,
-          "rain_mm": 9.1
+          "rain_mm": 10.6
         },
         {
           "date": "2026-12-30",
           "pm25_mean": 33,
           "band": 2,
-          "rain_mm": 6.3
+          "rain_mm": 7.3
         }
       ],
       "next_hours": [
-        {
-          "time": "2026-12-26T18:00:00.000Z",
-          "pm25": 44
-        },
-        {
-          "time": "2026-12-26T19:00:00.000Z",
-          "pm25": 37
-        },
-        {
-          "time": "2026-12-26T20:00:00.000Z",
-          "pm25": 28.5
-        },
         {
           "time": "2026-12-26T21:00:00.000Z",
           "pm25": 21.4
@@ -2084,6 +2072,18 @@
         {
           "time": "2026-12-27T17:00:00.000Z",
           "pm25": 27.2
+        },
+        {
+          "time": "2026-12-27T18:00:00.000Z",
+          "pm25": 26.3
+        },
+        {
+          "time": "2026-12-27T19:00:00.000Z",
+          "pm25": 26.1
+        },
+        {
+          "time": "2026-12-27T20:00:00.000Z",
+          "pm25": 23.6
         }
       ]
     }
